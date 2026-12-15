@@ -1,0 +1,1 @@
+{"RequestType":"Update","ResourceType":"Interface","targetDeviceName":"eth0","Settings":{"Connected":true,"NlMtu":1500,"Metric":10}}

@@ -1,0 +1,1 @@
+ro,nosuid,nodev,noexec,noatime,uid=1000,gid=1000,metadata,case=dir,nofail

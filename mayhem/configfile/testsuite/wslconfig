@@ -1,0 +1,7 @@
+[wsl2]
+memory=4GB
+kernelCommandLine = "quiet splash"
+[experimental]
+name=abc
+[general]
+callback=\x41\\b

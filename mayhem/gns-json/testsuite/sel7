@@ -1,0 +1,1 @@
+{"ID":"x","Name":"WSL","SourceMac":"00-15-5D-01-02-0A","Subnets":[{"GatewayAddress":"172.20.0.1","AddressPrefix":"172.20.0.0/20","IpSubnets":[{"IpAddressPrefix":"172.20.0.0/20"}]}],"Flags":0}

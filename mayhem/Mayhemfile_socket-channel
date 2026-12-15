@@ -1,0 +1,9 @@
+project: savantenvs/WSL
+target: socket-channel
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/socket-channel/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_socket_channel
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,28 @@
+config.rc=0
+config.automount=0
+config.root=/win dows/
+config.cgroup=0
+config.umask=77
+config.hostname=box
+config.systemd=1
+config.memory=4294967296
+mountinfo.rc=0
+mountinfo.ids=36,35
+mountinfo.root=/mnt1
+mountinfo.mountpoint=/mnt/with space
+mountinfo.fstype=ext3
+mountinfo.source=/dev/root
+mountinfo.super=rw,errors=continue
+mountflags.flags=0x403
+mountflags.options=uid=1000,metadata
+mountflags.nofail=1
+memsize=536870912
+guid={6b8a3e1c-0d2f-4a5b-9c7d-1e2f3a4b5c6d}
+mac=00-15-5D-01-02-0A
+csv=[a][b,c][d"e]
+unescape=a b c d e"f
+hostname=MyHost.Name
+bool=1
+json.loopback=2,eth0,10,fe80::1
+json.roundtrip={"family":10,"ipAddress":"fe80::1","operation":"Remove","targetDeviceName":"eth0"}
+json.invalid=rejected

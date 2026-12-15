@@ -1,0 +1,9 @@
+project: savantenvs/WSL
+target: mountinfo
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mountinfo/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_mountinfo
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/WSL
+target: strings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/strings/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_strings
+    libfuzzer: true
+    timeout: 10
